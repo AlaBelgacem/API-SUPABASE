@@ -5,8 +5,8 @@ import os
 
 app = FastAPI()
 
-SUPABASE_URL = "https://34.65.2.190.nip.io/"
-SUPABASE_KEY = "your-super-secret-and-long-postgres-password"
+SUPABASE_URL = os.getenv("SUPABASE_URL")
+SUPABASE_KEY = os.getenv("SUPABASE_KEY")
 supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 
